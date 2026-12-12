@@ -1,0 +1,10 @@
+step,detail
+Raw rows,10000
+Missing values,0
+Types fixed,text -> str
+Exact duplicates removed,0
+Cleaning,"URLs, @mentions, RT, #, emoticons, digits/punctuation removed; lowercased"
+Empty/1-word tweets removed,442
+Duplicates after cleaning removed,634
+Length outliers removed (>41 words),0
+Final rows,8924
